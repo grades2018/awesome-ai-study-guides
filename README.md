@@ -38,6 +38,7 @@ Where the raw material for a study guide comes from.
 - [Logseq](https://logseq.com/) - Open-source outliner for daily notes and linked topics.
 - [Notion](https://www.notion.com/) - Workspace for notes, databases, and course planners.
 - [Otter.ai](https://otter.ai/) - Live transcription and summaries for lectures and meetings.
+- [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns recorded lectures and video files into transcripts with speaker labels and segment times, plus a one-tap summary and TXT or DOCX export.
 
 ## Flashcards and Spaced Repetition
 
