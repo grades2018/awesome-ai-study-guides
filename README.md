@@ -25,6 +25,7 @@ Tools that write a study guide, summary, or revision material from your topic or
 - [Coconote](https://coconote.app/) - Records or imports lectures and turns them into notes, flashcards, and quizzes.
 - [Knowt](https://knowt.com/) - Notes and flashcards with AI-generated quizzes and study guides from your class material.
 - [Mindgrasp](https://www.mindgrasp.ai/) - AI study assistant that turns lectures, PDFs, and videos into notes, summaries, flashcards, and quizzes.
+- [Orkas](https://orkas.ai/) - Uses a desktop AI team to turn readings and notes into an editable study outline, written review material, or slides; core app is free and model charges may apply.
 - [Revisely](https://www.revisely.com/) - AI generator for flashcards and quizzes from your notes and documents.
 - [StudyFetch](https://www.studyfetch.com/) - Turns uploaded course materials into flashcards, quizzes, and notes with an AI tutor.
 
