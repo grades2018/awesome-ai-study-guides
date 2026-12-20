@@ -37,6 +37,7 @@ Where the raw material for a study guide comes from.
 - [Joplin](https://joplinapp.org/) - Open-source note-taking app with Markdown and end-to-end encrypted sync.
 - [Logseq](https://logseq.com/) - Open-source outliner for daily notes and linked topics.
 - [Notion](https://www.notion.com/) - Workspace for notes, databases, and course planners.
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Otter.ai](https://otter.ai/) - Live transcription and summaries for lectures and meetings.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns recorded lectures and video files into transcripts with speaker labels and segment times, plus a one-tap summary and TXT or DOCX export.
 
