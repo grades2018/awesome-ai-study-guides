@@ -36,6 +36,7 @@ Where the raw material for a study guide comes from.
 - ⭐ [Obsidian](https://obsidian.md/) - Local Markdown notes with links between ideas, easy to turn into an outline for a guide.
 - [Joplin](https://joplinapp.org/) - Open-source note-taking app with Markdown and end-to-end encrypted sync.
 - [Logseq](https://logseq.com/) - Open-source outliner for daily notes and linked topics.
+- [Memo Card](https://memocard.com/) - Browser-based AI lecture notes and live bilingual translation workspace with PDF/PPTX slide linking, mind maps, quizzes, and Anki/Quizlet flashcard export.
 - [Notion](https://www.notion.com/) - Workspace for notes, databases, and course planners.
 - [Otter.ai](https://otter.ai/) - Live transcription and summaries for lectures and meetings.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns recorded lectures and video files into transcripts with speaker labels and segment times, plus a one-tap summary and TXT or DOCX export.
