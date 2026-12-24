@@ -58,6 +58,7 @@ For courses with long reading lists.
 - ⭐ [Zotero](https://www.zotero.org/) - Free, open-source reference manager for collecting, annotating, and citing sources.
 - [Consensus](https://consensus.app/) - AI search engine that answers questions from peer-reviewed research.
 - [Elicit](https://elicit.com/) - AI research assistant for finding, summarizing, and extracting data from papers.
+- [Graded Reader Level Estimator](https://github.com/grades2018/graded-reader-level-estimator) - Open-source browser tool and Node.js CLI that estimates English CEFR reading level (A1 to C1+) and highlights harder sentences and vocabulary, with a [live version](https://grades2018.github.io/graded-reader-level-estimator/).
 - [Hypothesis](https://hypothes.is/) - Open annotation for web pages and PDFs, alone or with a study group.
 - [MarginNote](https://www.marginnote.com/) - PDF and e-book reader that links highlights to mind maps and flashcards.
 - [Readwise](https://www.readwise.io/) - Collects highlights from books and articles and resurfaces them for review.
